@@ -1,0 +1,744 @@
+[0.000000] (-) TimerEvent: {}
+[0.001560] (my_package) JobQueued: {'identifier': 'my_package', 'dependencies': OrderedDict()}
+[0.001690] (serial) JobQueued: {'identifier': 'serial', 'dependencies': OrderedDict()}
+[0.001761] (serial_motor_demo_msgs) JobQueued: {'identifier': 'serial_motor_demo_msgs', 'dependencies': OrderedDict()}
+[0.001825] (diffdrive_arduino) JobQueued: {'identifier': 'diffdrive_arduino', 'dependencies': OrderedDict({'serial': '/home/yusen/robot_ws/install/serial'})}
+[0.001904] (serial_motor_demo) JobQueued: {'identifier': 'serial_motor_demo', 'dependencies': OrderedDict({'serial_motor_demo_msgs': '/home/yusen/robot_ws/install/serial_motor_demo_msgs'})}
+[0.001974] (serial) JobStarted: {'identifier': 'serial'}
+[0.046415] (serial_motor_demo_msgs) JobStarted: {'identifier': 'serial_motor_demo_msgs'}
+[0.068099] (my_package) JobStarted: {'identifier': 'my_package'}
+[0.094016] (serial) JobProgress: {'identifier': 'serial', 'progress': 'cmake'}
+[0.096468] (serial) Command: {'cmd': ['/usr/bin/cmake', '/home/yusen/robot_ws/src/serial', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/yusen/robot_ws/install/serial'], 'cwd': '/home/yusen/robot_ws/build/serial', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.109 34398 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/yusen/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/yusen/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/serial', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.109 34398 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/yusen/robot_ws/build/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/yusen/robot_ws/install/serial_motor_demo:/opt/ros/jazzy'}), 'shell': False}
+[0.100039] (-) TimerEvent: {}
+[0.112422] (serial_motor_demo_msgs) JobProgress: {'identifier': 'serial_motor_demo_msgs', 'progress': 'cmake'}
+[0.119895] (serial_motor_demo_msgs) JobProgress: {'identifier': 'serial_motor_demo_msgs', 'progress': 'build'}
+[0.123085] (serial_motor_demo_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yusen/robot_ws/build/serial_motor_demo_msgs', '--', '-j4', '-l4'], 'cwd': '/home/yusen/robot_ws/build/serial_motor_demo_msgs', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.109 34398 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/yusen/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/yusen/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/serial_motor_demo_msgs', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.109 34398 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/yusen/robot_ws/build/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/yusen/robot_ws/install/serial_motor_demo:/opt/ros/jazzy'}), 'shell': False}
+[0.139467] (my_package) JobProgress: {'identifier': 'my_package', 'progress': 'cmake'}
+[0.152454] (my_package) JobProgress: {'identifier': 'my_package', 'progress': 'build'}
+[0.153740] (my_package) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yusen/robot_ws/build/my_package', '--', '-j4', '-l4'], 'cwd': '/home/yusen/robot_ws/build/my_package', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.109 34398 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/yusen/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/yusen/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/my_package', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.109 34398 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/yusen/robot_ws/build/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/yusen/robot_ws/install/serial_motor_demo:/opt/ros/jazzy'}), 'shell': False}
+[0.200235] (-) TimerEvent: {}
+[0.301070] (-) TimerEvent: {}
+[0.402278] (-) TimerEvent: {}
+[0.503161] (-) TimerEvent: {}
+[0.603970] (-) TimerEvent: {}
+[0.677252] (my_package) CommandEnded: {'returncode': 0}
+[0.692660] (my_package) JobProgress: {'identifier': 'my_package', 'progress': 'install'}
+[0.704267] (-) TimerEvent: {}
+[0.747059] (my_package) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yusen/robot_ws/build/my_package'], 'cwd': '/home/yusen/robot_ws/build/my_package', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.109 34398 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/yusen/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/yusen/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/my_package', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.109 34398 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/yusen/robot_ws/build/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/yusen/robot_ws/install/serial_motor_demo:/opt/ros/jazzy'}), 'shell': False}
+[0.797777] (my_package) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.802405] (my_package) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.804445] (-) TimerEvent: {}
+[0.811203] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/launch/listener.launch.py\n'}
+[0.816639] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/launch/talker.launch.py\n'}
+[0.817723] (serial_motor_demo_msgs) StdoutLine: {'line': b'[  1%] Built target serial_motor_demo_msgs__rosidl_generator_type_description\n'}
+[0.818658] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/ament_index/resource_index/package_run_dependencies/my_package\n'}
+[0.827354] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/ament_index/resource_index/parent_prefix_path/my_package\n'}
+[0.830919] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/environment/ament_prefix_path.sh\n'}
+[0.831840] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/environment/ament_prefix_path.dsv\n'}
+[0.836701] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/environment/path.sh\n'}
+[0.837936] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/environment/path.dsv\n'}
+[0.840540] (serial_motor_demo_msgs) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_symlink_serial_motor_demo_msgs\n'}
+[0.843293] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.bash\n'}
+[0.846872] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.sh\n'}
+[0.852243] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.zsh\n'}
+[0.854462] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.dsv\n'}
+[0.855242] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/package.dsv\n'}
+[0.907710] (-) TimerEvent: {}
+[0.938816] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/ament_index/resource_index/packages/my_package\n'}
+[0.943048] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/cmake/my_packageConfig.cmake\n'}
+[0.947423] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/cmake/my_packageConfig-version.cmake\n'}
+[0.953975] (my_package) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/package.xml\n'}
+[0.965783] (my_package) CommandEnded: {'returncode': 0}
+[0.972914] (serial_motor_demo_msgs) StdoutLine: {'line': b'[  3%] Built target serial_motor_demo_msgs__cpp\n'}
+[1.007902] (-) TimerEvent: {}
+[1.069063] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 24%] Built target serial_motor_demo_msgs__rosidl_generator_c\n'}
+[1.108100] (-) TimerEvent: {}
+[1.175810] (my_package) JobEnded: {'identifier': 'my_package', 'rc': 0}
+[1.208340] (-) TimerEvent: {}
+[1.309216] (-) TimerEvent: {}
+[1.394558] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 33%] Built target serial_motor_demo_msgs__rosidl_typesupport_introspection_cpp\n'}
+[1.395353] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 42%] Built target serial_motor_demo_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[1.409436] (-) TimerEvent: {}
+[1.417798] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 51%] Built target serial_motor_demo_msgs__rosidl_typesupport_cpp\n'}
+[1.512175] (-) TimerEvent: {}
+[1.596180] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 61%] Built target serial_motor_demo_msgs__rosidl_typesupport_c\n'}
+[1.612436] (-) TimerEvent: {}
+[1.616095] (serial) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[1.631452] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 70%] Built target serial_motor_demo_msgs__rosidl_typesupport_fastrtps_c\n'}
+[1.642600] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 79%] Built target serial_motor_demo_msgs__rosidl_typesupport_introspection_c\n'}
+[1.712655] (-) TimerEvent: {}
+[1.768174] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 79%] Built target serial_motor_demo_msgs\n'}
+[1.812824] (-) TimerEvent: {}
+[1.911631] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 81%] Built target serial_motor_demo_msgs__py\n'}
+[1.913003] (-) TimerEvent: {}
+[2.013774] (-) TimerEvent: {}
+[2.114405] (-) TimerEvent: {}
+[2.141207] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 88%] Built target serial_motor_demo_msgs__rosidl_generator_py\n'}
+[2.214844] (-) TimerEvent: {}
+[2.239841] (serial_motor_demo_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[2.316672] (-) TimerEvent: {}
+[2.327026] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 92%] Built target serial_motor_demo_msgs_s__rosidl_typesupport_introspection_c\n'}
+[2.330657] (serial_motor_demo_msgs) StdoutLine: {'line': b'[ 96%] Built target serial_motor_demo_msgs_s__rosidl_typesupport_c\n'}
+[2.334664] (serial_motor_demo_msgs) StdoutLine: {'line': b'[100%] Built target serial_motor_demo_msgs_s__rosidl_typesupport_fastrtps_c\n'}
+[2.396087] (serial_motor_demo_msgs) StdoutLine: {'line': b'writing serial_motor_demo_msgs.egg-info/PKG-INFO\n'}
+[2.397364] (serial_motor_demo_msgs) StdoutLine: {'line': b'writing dependency_links to serial_motor_demo_msgs.egg-info/dependency_links.txt\n'}
+[2.398863] (serial_motor_demo_msgs) StdoutLine: {'line': b'writing top-level names to serial_motor_demo_msgs.egg-info/top_level.txt\n'}
+[2.416843] (-) TimerEvent: {}
+[2.504799] (serial) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[2.517026] (-) TimerEvent: {}
+[2.607701] (serial) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.617192] (-) TimerEvent: {}
+[2.717865] (-) TimerEvent: {}
+[2.734046] (serial_motor_demo_msgs) StdoutLine: {'line': b"reading manifest file 'serial_motor_demo_msgs.egg-info/SOURCES.txt'\n"}
+[2.738153] (serial_motor_demo_msgs) StdoutLine: {'line': b"writing manifest file 'serial_motor_demo_msgs.egg-info/SOURCES.txt'\n"}
+[2.818143] (-) TimerEvent: {}
+[2.899115] (serial_motor_demo_msgs) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_serial_motor_demo_msgs_egg\n'}
+[2.918328] (-) TimerEvent: {}
+[2.961839] (serial_motor_demo_msgs) CommandEnded: {'returncode': 0}
+[2.967520] (serial_motor_demo_msgs) JobProgress: {'identifier': 'serial_motor_demo_msgs', 'progress': 'install'}
+[2.968534] (serial_motor_demo_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yusen/robot_ws/build/serial_motor_demo_msgs'], 'cwd': '/home/yusen/robot_ws/build/serial_motor_demo_msgs', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.109 34398 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/yusen/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/yusen/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/serial_motor_demo_msgs', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.109 34398 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/yusen/robot_ws/build/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/yusen/robot_ws/install/serial_motor_demo:/opt/ros/jazzy'}), 'shell': False}
+[3.014035] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.017274] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[3.018451] (-) TimerEvent: {}
+[3.020274] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/ament_index/resource_index/rosidl_interfaces/serial_motor_demo_msgs\n'}
+[3.022720] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/msg/MotorCommand.json\n'}
+[3.024614] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/msg/MotorVels.json\n'}
+[3.026535] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/msg/EncoderVals.json\n'}
+[3.034384] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/encoder_vals__functions.h\n'}
+[3.036258] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/encoder_vals__struct.h\n'}
+[3.038271] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/encoder_vals__type_support.h\n'}
+[3.040115] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_command__functions.h\n'}
+[3.042038] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_command__struct.h\n'}
+[3.044157] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_command__type_support.h\n'}
+[3.046209] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_vels__functions.h\n'}
+[3.048214] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_vels__struct.h\n'}
+[3.050192] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_vels__type_support.h\n'}
+[3.052068] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/encoder_vals.h\n'}
+[3.053928] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/motor_command.h\n'}
+[3.055775] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/motor_vels.h\n'}
+[3.057599] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[3.059703] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/environment/library_path.sh\n'}
+[3.060811] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/environment/library_path.dsv\n'}
+[3.065965] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/encoder_vals__rosidl_typesupport_fastrtps_c.h\n'}
+[3.068003] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_command__rosidl_typesupport_fastrtps_c.h\n'}
+[3.069901] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_vels__rosidl_typesupport_fastrtps_c.h\n'}
+[3.072068] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[3.076073] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/encoder_vals__rosidl_typesupport_introspection_c.h\n'}
+[3.078423] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_command__rosidl_typesupport_introspection_c.h\n'}
+[3.080802] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_vels__rosidl_typesupport_introspection_c.h\n'}
+[3.082693] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[3.087964] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/encoder_vals__builder.hpp\n'}
+[3.089866] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/encoder_vals__struct.hpp\n'}
+[3.091789] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/encoder_vals__traits.hpp\n'}
+[3.093891] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/encoder_vals__type_support.hpp\n'}
+[3.096293] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_command__builder.hpp\n'}
+[3.098474] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_command__struct.hpp\n'}
+[3.100412] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_command__traits.hpp\n'}
+[3.102443] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_command__type_support.hpp\n'}
+[3.104561] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_vels__builder.hpp\n'}
+[3.106686] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_vels__struct.hpp\n'}
+[3.108774] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_vels__traits.hpp\n'}
+[3.110929] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_vels__type_support.hpp\n'}
+[3.112897] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/encoder_vals.hpp\n'}
+[3.114799] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/motor_command.hpp\n'}
+[3.116711] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/motor_vels.hpp\n'}
+[3.118563] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[3.119267] (-) TimerEvent: {}
+[3.124264] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/encoder_vals__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.126112] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.128108] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_vels__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.129995] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[3.133792] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/encoder_vals__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.136178] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.138243] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/include/serial_motor_demo_msgs/serial_motor_demo_msgs/msg/detail/motor_vels__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.140044] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/environment/pythonpath.sh\n'}
+[3.141213] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/environment/pythonpath.dsv\n'}
+[3.144003] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[3.145649] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[3.146364] (serial) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.147295] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[3.148977] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[3.155855] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/__init__.py\n'}
+[3.157517] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/_serial_motor_demo_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[3.159195] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/_serial_motor_demo_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[3.160763] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/_serial_motor_demo_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[3.162900] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/msg/__init__.py\n'}
+[3.164426] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/msg/_encoder_vals.py\n'}
+[3.166027] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/msg/_encoder_vals_s.c\n'}
+[3.167601] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/msg/_motor_command.py\n'}
+[3.169187] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/msg/_motor_command_s.c\n'}
+[3.170859] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/msg/_motor_vels.py\n'}
+[3.172467] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/msg/_motor_vels_s.c\n'}
+[3.174310] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/serial_motor_demo_msgs_s__rosidl_typesupport_c.so\n'}
+[3.175792] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/serial_motor_demo_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[3.177327] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/serial_motor_demo_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[3.179744] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/serial_motor_demo_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[3.181947] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/serial_motor_demo_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[3.183551] (serial) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.184217] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/serial_motor_demo_msgs_s__rosidl_typesupport_c.so\n'}
+[3.185896] (serial) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.186550] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/msg/MotorCommand.idl\n'}
+[3.188367] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/msg/MotorVels.idl\n'}
+[3.189038] (serial) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.190272] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/msg/EncoderVals.idl\n'}
+[3.192077] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/msg/MotorCommand.msg\n'}
+[3.193882] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/msg/MotorVels.msg\n'}
+[3.195629] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/msg/EncoderVals.msg\n'}
+[3.197101] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/ament_index/resource_index/package_run_dependencies/serial_motor_demo_msgs\n'}
+[3.199858] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/ament_index/resource_index/parent_prefix_path/serial_motor_demo_msgs\n'}
+[3.201943] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/environment/ament_prefix_path.sh\n'}
+[3.203164] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/environment/ament_prefix_path.dsv\n'}
+[3.205172] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/environment/path.sh\n'}
+[3.206355] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/environment/path.dsv\n'}
+[3.208183] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/local_setup.bash\n'}
+[3.209977] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/local_setup.sh\n'}
+[3.211813] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/local_setup.zsh\n'}
+[3.212895] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/local_setup.dsv\n'}
+[3.213717] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/package.dsv\n'}
+[3.219459] (-) TimerEvent: {}
+[3.242794] (serial) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.266288] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/ament_index/resource_index/packages/serial_motor_demo_msgs\n'}
+[3.268592] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[3.270515] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[3.272465] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[3.274406] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[3.279516] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[3.281413] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[3.283389] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[3.285351] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/serial_motor_demo_msgsConfig.cmake\n'}
+[3.287076] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/serial_motor_demo_msgsConfig-version.cmake\n'}
+[3.289071] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/package.xml\n'}
+[3.293222] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/libserial_motor_demo_msgs__rosidl_generator_c.so\n'}
+[3.297724] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/libserial_motor_demo_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[3.303064] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/libserial_motor_demo_msgs__rosidl_typesupport_introspection_c.so\n'}
+[3.307302] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/libserial_motor_demo_msgs__rosidl_typesupport_c.so\n'}
+[3.311882] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/libserial_motor_demo_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[3.316860] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/libserial_motor_demo_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[3.319625] (-) TimerEvent: {}
+[3.321460] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/libserial_motor_demo_msgs__rosidl_typesupport_cpp.so\n'}
+[3.419806] (-) TimerEvent: {}
+[3.512349] (serial_motor_demo_msgs) StdoutLine: {'line': b"Listing '/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs'...\n"}
+[3.514774] (serial_motor_demo_msgs) StdoutLine: {'line': b"Listing '/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages/serial_motor_demo_msgs/msg'...\n"}
+[3.520024] (-) TimerEvent: {}
+[3.548287] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/libserial_motor_demo_msgs__rosidl_generator_py.so\n'}
+[3.553002] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/export_serial_motor_demo_msgs__rosidl_generator_cExport.cmake\n'}
+[3.553695] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/export_serial_motor_demo_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[3.555923] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/export_serial_motor_demo_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[3.556674] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/export_serial_motor_demo_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[3.558877] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/serial_motor_demo_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[3.559546] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/serial_motor_demo_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[3.561840] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/serial_motor_demo_msgs__rosidl_typesupport_cExport.cmake\n'}
+[3.562592] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/serial_motor_demo_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[3.564949] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/export_serial_motor_demo_msgs__rosidl_generator_cppExport.cmake\n'}
+[3.567564] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/export_serial_motor_demo_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[3.568596] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/export_serial_motor_demo_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[3.571018] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/serial_motor_demo_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[3.571820] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/serial_motor_demo_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[3.574183] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/serial_motor_demo_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[3.575079] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/serial_motor_demo_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[3.577110] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/export_serial_motor_demo_msgs__rosidl_generator_pyExport.cmake\n'}
+[3.578048] (serial_motor_demo_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/yusen/robot_ws/install/serial_motor_demo_msgs/share/serial_motor_demo_msgs/cmake/export_serial_motor_demo_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[3.586870] (serial_motor_demo_msgs) CommandEnded: {'returncode': 0}
+[3.620200] (-) TimerEvent: {}
+[3.691754] (serial_motor_demo_msgs) JobEnded: {'identifier': 'serial_motor_demo_msgs', 'rc': 0}
+[3.696110] (serial_motor_demo) JobStarted: {'identifier': 'serial_motor_demo'}
+[3.720543] (-) TimerEvent: {}
+[3.797961] (serial) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.820662] (-) TimerEvent: {}
+[3.836467] (serial) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.837684] (serial) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.839657] (serial) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.877463] (serial) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[3.920822] (-) TimerEvent: {}
+[4.021425] (-) TimerEvent: {}
+[4.122223] (-) TimerEvent: {}
+[4.222950] (-) TimerEvent: {}
+[4.323597] (-) TimerEvent: {}
+[4.424433] (-) TimerEvent: {}
+[4.525325] (-) TimerEvent: {}
+[4.626281] (-) TimerEvent: {}
+[4.727131] (-) TimerEvent: {}
+[4.735385] (serial) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[4.827361] (-) TimerEvent: {}
+[4.928399] (-) TimerEvent: {}
+[5.029114] (-) TimerEvent: {}
+[5.129900] (-) TimerEvent: {}
+[5.180321] (serial) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[5.230042] (-) TimerEvent: {}
+[5.330600] (-) TimerEvent: {}
+[5.431184] (-) TimerEvent: {}
+[5.531852] (-) TimerEvent: {}
+[5.617453] (serial) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 2.5.4 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)\n'}
+[5.632053] (-) TimerEvent: {}
+[5.732711] (-) TimerEvent: {}
+[5.742627] (serial) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0")  \n'}
+[5.787602] (serial) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[5.799179] (serial) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[5.832904] (-) TimerEvent: {}
+[5.933556] (-) TimerEvent: {}
+[6.034248] (-) TimerEvent: {}
+[6.135011] (-) TimerEvent: {}
+[6.235645] (-) TimerEvent: {}
+[6.336278] (-) TimerEvent: {}
+[6.356403] (serial) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[6.362026] (serial) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[6.436437] (-) TimerEvent: {}
+[6.537066] (-) TimerEvent: {}
+[6.637856] (-) TimerEvent: {}
+[6.738636] (-) TimerEvent: {}
+[6.839611] (-) TimerEvent: {}
+[6.863108] (serial) StdoutLine: {'line': b'-- Configuring done (6.5s)\n'}
+[6.939776] (-) TimerEvent: {}
+[6.945966] (serial) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[6.967417] (serial) StdoutLine: {'line': b'-- Build files have been written to: /home/yusen/robot_ws/build/serial\n'}
+[6.990781] (serial) CommandEnded: {'returncode': 0}
+[6.992446] (serial) JobProgress: {'identifier': 'serial', 'progress': 'build'}
+[6.993288] (serial) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yusen/robot_ws/build/serial', '--', '-j4', '-l4'], 'cwd': '/home/yusen/robot_ws/build/serial', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.109 34398 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/yusen/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/yusen/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/serial', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.109 34398 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/yusen/robot_ws/build/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/yusen/robot_ws/install/serial_motor_demo:/opt/ros/jazzy'}), 'shell': False}
+[7.039977] (-) TimerEvent: {}
+[7.140711] (-) TimerEvent: {}
+[7.242663] (-) TimerEvent: {}
+[7.285024] (serial) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[7.295753] (serial) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o\x1b[0m\n'}
+[7.315820] (serial) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o\x1b[0m\n'}
+[7.317672] (serial) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[7.343395] (-) TimerEvent: {}
+[7.448129] (-) TimerEvent: {}
+[7.549293] (-) TimerEvent: {}
+[7.650751] (-) TimerEvent: {}
+[7.753126] (-) TimerEvent: {}
+[7.855647] (-) TimerEvent: {}
+[7.956416] (-) TimerEvent: {}
+[8.060455] (-) TimerEvent: {}
+[8.164664] (-) TimerEvent: {}
+[8.265626] (-) TimerEvent: {}
+[8.368927] (-) TimerEvent: {}
+[8.469807] (-) TimerEvent: {}
+[8.572802] (-) TimerEvent: {}
+[8.675461] (-) TimerEvent: {}
+[8.780696] (-) TimerEvent: {}
+[8.881725] (-) TimerEvent: {}
+[8.985120] (-) TimerEvent: {}
+[9.087749] (-) TimerEvent: {}
+[9.190720] (-) TimerEvent: {}
+[9.292642] (-) TimerEvent: {}
+[9.396110] (-) TimerEvent: {}
+[9.498914] (-) TimerEvent: {}
+[9.602729] (-) TimerEvent: {}
+[9.703628] (-) TimerEvent: {}
+[9.808709] (-) TimerEvent: {}
+[9.909837] (-) TimerEvent: {}
+[10.011031] (-) TimerEvent: {}
+[10.116678] (-) TimerEvent: {}
+[10.217671] (-) TimerEvent: {}
+[10.319817] (-) TimerEvent: {}
+[10.423774] (-) TimerEvent: {}
+[10.527823] (-) TimerEvent: {}
+[10.630617] (-) TimerEvent: {}
+[10.735732] (-) TimerEvent: {}
+[10.836893] (-) TimerEvent: {}
+[10.937962] (-) TimerEvent: {}
+[11.043140] (-) TimerEvent: {}
+[11.144243] (-) TimerEvent: {}
+[11.248316] (-) TimerEvent: {}
+[11.269560] (serial_motor_demo) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/yusen/robot_ws/build/serial_motor_demo/build', '--no-deps', 'symlink_data'], 'cwd': '/home/yusen/robot_ws/build/serial_motor_demo', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.109 34398 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/yusen/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/yusen/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/serial_motor_demo', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.109 34398 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/yusen/robot_ws/build/serial_motor_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:/home/yusen/robot_ws/build/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[11.348745] (-) TimerEvent: {}
+[11.453382] (-) TimerEvent: {}
+[11.554418] (-) TimerEvent: {}
+[11.649825] (serial) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o\x1b[0m\n'}
+[11.656658] (-) TimerEvent: {}
+[11.757445] (-) TimerEvent: {}
+[11.859662] (-) TimerEvent: {}
+[11.960565] (-) TimerEvent: {}
+[12.063166] (-) TimerEvent: {}
+[12.167241] (-) TimerEvent: {}
+[12.271076] (-) TimerEvent: {}
+[12.374094] (-) TimerEvent: {}
+[12.467016] (serial_motor_demo) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options\n'}
+[12.468302] (serial_motor_demo) StderrLine: {'line': b'!!\n'}
+[12.469074] (serial_motor_demo) StderrLine: {'line': b'\n'}
+[12.472861] (serial_motor_demo) StderrLine: {'line': b'        ********************************************************************************\n'}
+[12.473549] (serial_motor_demo) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[12.474256] (-) TimerEvent: {}
+[12.477814] (serial_motor_demo) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[12.478627] (serial_motor_demo) StderrLine: {'line': b'\n'}
+[12.479421] (serial_motor_demo) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[12.480079] (serial_motor_demo) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[12.483827] (serial_motor_demo) StderrLine: {'line': b'\n'}
+[12.484470] (serial_motor_demo) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[12.485283] (serial_motor_demo) StderrLine: {'line': b'        ********************************************************************************\n'}
+[12.485930] (serial_motor_demo) StderrLine: {'line': b'\n'}
+[12.486473] (serial_motor_demo) StderrLine: {'line': b'!!\n'}
+[12.490620] (serial_motor_demo) StderrLine: {'line': b'  opt = self.warn_dash_deprecation(opt, section)\n'}
+[12.575719] (-) TimerEvent: {}
+[12.680071] (-) TimerEvent: {}
+[12.781621] (-) TimerEvent: {}
+[12.884718] (-) TimerEvent: {}
+[12.988296] (-) TimerEvent: {}
+[13.091090] (-) TimerEvent: {}
+[13.193985] (-) TimerEvent: {}
+[13.296915] (-) TimerEvent: {}
+[13.397888] (-) TimerEvent: {}
+[13.500161] (-) TimerEvent: {}
+[13.602074] (-) TimerEvent: {}
+[13.704103] (-) TimerEvent: {}
+[13.807216] (-) TimerEvent: {}
+[13.908217] (-) TimerEvent: {}
+[14.012030] (-) TimerEvent: {}
+[14.112994] (-) TimerEvent: {}
+[14.213965] (-) TimerEvent: {}
+[14.316090] (-) TimerEvent: {}
+[14.419082] (-) TimerEvent: {}
+[14.525311] (-) TimerEvent: {}
+[14.550943] (serial) StdoutLine: {'line': b'[ 42%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[14.628727] (-) TimerEvent: {}
+[14.729964] (-) TimerEvent: {}
+[14.824988] (serial) StdoutLine: {'line': b'[ 42%] Built target gtest_main\n'}
+[14.832685] (-) TimerEvent: {}
+[14.871834] (serial) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library libserial.a\x1b[0m\n'}
+[14.913933] (serial_motor_demo) StdoutLine: {'line': b'running develop\n'}
+[14.932863] (-) TimerEvent: {}
+[15.034276] (-) TimerEvent: {}
+[15.117957] (serial) StdoutLine: {'line': b'[ 50%] Built target serial\n'}
+[15.134462] (-) TimerEvent: {}
+[15.236724] (-) TimerEvent: {}
+[15.248452] (serial) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/serial_example.dir/examples/serial_example.cc.o\x1b[0m\n'}
+[15.336995] (-) TimerEvent: {}
+[15.437817] (-) TimerEvent: {}
+[15.538574] (-) TimerEvent: {}
+[15.639791] (-) TimerEvent: {}
+[15.740672] (-) TimerEvent: {}
+[15.841704] (-) TimerEvent: {}
+[15.943407] (-) TimerEvent: {}
+[16.044438] (-) TimerEvent: {}
+[16.145869] (-) TimerEvent: {}
+[16.246910] (-) TimerEvent: {}
+[16.348220] (-) TimerEvent: {}
+[16.449108] (-) TimerEvent: {}
+[16.550108] (-) TimerEvent: {}
+[16.651418] (-) TimerEvent: {}
+[16.752306] (-) TimerEvent: {}
+[16.853625] (-) TimerEvent: {}
+[16.938937] (serial_motor_demo) StdoutLine: {'line': b'running egg_info\n'}
+[16.953844] (-) TimerEvent: {}
+[17.054735] (-) TimerEvent: {}
+[17.120999] (serial_motor_demo) StdoutLine: {'line': b'writing serial_motor_demo.egg-info/PKG-INFO\n'}
+[17.122670] (serial_motor_demo) StdoutLine: {'line': b'writing dependency_links to serial_motor_demo.egg-info/dependency_links.txt\n'}
+[17.124164] (serial_motor_demo) StdoutLine: {'line': b'writing entry points to serial_motor_demo.egg-info/entry_points.txt\n'}
+[17.125349] (serial_motor_demo) StdoutLine: {'line': b'writing requirements to serial_motor_demo.egg-info/requires.txt\n'}
+[17.127837] (serial_motor_demo) StdoutLine: {'line': b'writing top-level names to serial_motor_demo.egg-info/top_level.txt\n'}
+[17.154932] (-) TimerEvent: {}
+[17.255727] (-) TimerEvent: {}
+[17.356429] (-) TimerEvent: {}
+[17.380006] (serial) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX executable serial_example\x1b[0m\n'}
+[17.456717] (-) TimerEvent: {}
+[17.474897] (serial_motor_demo) StdoutLine: {'line': b"reading manifest file 'serial_motor_demo.egg-info/SOURCES.txt'\n"}
+[17.479793] (serial_motor_demo) StdoutLine: {'line': b"writing manifest file 'serial_motor_demo.egg-info/SOURCES.txt'\n"}
+[17.556910] (-) TimerEvent: {}
+[17.657826] (-) TimerEvent: {}
+[17.695416] (serial_motor_demo) StdoutLine: {'line': b'running build_ext\n'}
+[17.696842] (serial_motor_demo) StdoutLine: {'line': b'Creating /home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages/serial-motor-demo.egg-link (link to .)\n'}
+[17.701439] (serial_motor_demo) StdoutLine: {'line': b'Installing driver script to /home/yusen/robot_ws/install/serial_motor_demo/lib/serial_motor_demo\n'}
+[17.703144] (serial_motor_demo) StdoutLine: {'line': b'Installing gui script to /home/yusen/robot_ws/install/serial_motor_demo/lib/serial_motor_demo\n'}
+[17.705316] (serial_motor_demo) StdoutLine: {'line': b'\n'}
+[17.706221] (serial_motor_demo) StdoutLine: {'line': b'Installed /home/yusen/robot_ws/build/serial_motor_demo\n'}
+[17.707560] (serial_motor_demo) StdoutLine: {'line': b'running symlink_data\n'}
+[17.758164] (-) TimerEvent: {}
+[17.854044] (serial) StdoutLine: {'line': b'[ 64%] Built target serial_example\n'}
+[17.858756] (-) TimerEvent: {}
+[17.906119] (serial_motor_demo) CommandEnded: {'returncode': 0}
+[17.947940] (serial_motor_demo) JobEnded: {'identifier': 'serial_motor_demo', 'rc': 0}
+[17.958932] (-) TimerEvent: {}
+[18.059605] (-) TimerEvent: {}
+[18.160241] (-) TimerEvent: {}
+[18.260920] (-) TimerEvent: {}
+[18.361616] (-) TimerEvent: {}
+[18.462329] (-) TimerEvent: {}
+[18.563067] (-) TimerEvent: {}
+[18.663665] (-) TimerEvent: {}
+[18.764271] (-) TimerEvent: {}
+[18.864987] (-) TimerEvent: {}
+[18.965641] (-) TimerEvent: {}
+[19.066288] (-) TimerEvent: {}
+[19.166978] (-) TimerEvent: {}
+[19.267632] (-) TimerEvent: {}
+[19.368291] (-) TimerEvent: {}
+[19.468997] (-) TimerEvent: {}
+[19.569743] (-) TimerEvent: {}
+[19.670393] (-) TimerEvent: {}
+[19.771108] (-) TimerEvent: {}
+[19.871914] (-) TimerEvent: {}
+[19.973009] (-) TimerEvent: {}
+[20.073662] (-) TimerEvent: {}
+[20.174310] (-) TimerEvent: {}
+[20.275015] (-) TimerEvent: {}
+[20.375669] (-) TimerEvent: {}
+[20.476268] (-) TimerEvent: {}
+[20.576987] (-) TimerEvent: {}
+[20.677645] (-) TimerEvent: {}
+[20.778266] (-) TimerEvent: {}
+[20.878996] (-) TimerEvent: {}
+[20.979656] (-) TimerEvent: {}
+[21.080325] (-) TimerEvent: {}
+[21.181029] (-) TimerEvent: {}
+[21.281730] (-) TimerEvent: {}
+[21.382395] (-) TimerEvent: {}
+[21.483092] (-) TimerEvent: {}
+[21.583830] (-) TimerEvent: {}
+[21.684572] (-) TimerEvent: {}
+[21.785270] (-) TimerEvent: {}
+[21.885976] (-) TimerEvent: {}
+[21.986643] (-) TimerEvent: {}
+[22.087285] (-) TimerEvent: {}
+[22.188062] (-) TimerEvent: {}
+[22.288718] (-) TimerEvent: {}
+[22.389472] (-) TimerEvent: {}
+[22.490188] (-) TimerEvent: {}
+[22.590915] (-) TimerEvent: {}
+[22.691770] (-) TimerEvent: {}
+[22.792410] (-) TimerEvent: {}
+[22.893104] (-) TimerEvent: {}
+[22.993778] (-) TimerEvent: {}
+[23.094406] (-) TimerEvent: {}
+[23.195085] (-) TimerEvent: {}
+[23.295705] (-) TimerEvent: {}
+[23.396305] (-) TimerEvent: {}
+[23.497011] (-) TimerEvent: {}
+[23.597662] (-) TimerEvent: {}
+[23.698288] (-) TimerEvent: {}
+[23.798963] (-) TimerEvent: {}
+[23.899604] (-) TimerEvent: {}
+[24.000229] (-) TimerEvent: {}
+[24.100909] (-) TimerEvent: {}
+[24.201582] (-) TimerEvent: {}
+[24.302204] (-) TimerEvent: {}
+[24.402905] (-) TimerEvent: {}
+[24.503563] (-) TimerEvent: {}
+[24.604236] (-) TimerEvent: {}
+[24.704928] (-) TimerEvent: {}
+[24.805608] (-) TimerEvent: {}
+[24.906231] (-) TimerEvent: {}
+[25.006927] (-) TimerEvent: {}
+[25.107601] (-) TimerEvent: {}
+[25.208233] (-) TimerEvent: {}
+[25.308938] (-) TimerEvent: {}
+[25.409616] (-) TimerEvent: {}
+[25.510271] (-) TimerEvent: {}
+[25.610980] (-) TimerEvent: {}
+[25.711696] (-) TimerEvent: {}
+[25.812346] (-) TimerEvent: {}
+[25.913047] (-) TimerEvent: {}
+[26.013671] (-) TimerEvent: {}
+[26.114312] (-) TimerEvent: {}
+[26.215103] (-) TimerEvent: {}
+[26.316118] (-) TimerEvent: {}
+[26.417084] (-) TimerEvent: {}
+[26.517685] (-) TimerEvent: {}
+[26.618325] (-) TimerEvent: {}
+[26.719033] (-) TimerEvent: {}
+[26.819670] (-) TimerEvent: {}
+[26.920321] (-) TimerEvent: {}
+[27.021013] (-) TimerEvent: {}
+[27.121669] (-) TimerEvent: {}
+[27.222325] (-) TimerEvent: {}
+[27.323005] (-) TimerEvent: {}
+[27.423727] (-) TimerEvent: {}
+[27.524758] (-) TimerEvent: {}
+[27.625827] (-) TimerEvent: {}
+[27.681974] (serial) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[27.726011] (-) TimerEvent: {}
+[27.826858] (-) TimerEvent: {}
+[27.927924] (-) TimerEvent: {}
+[28.028861] (-) TimerEvent: {}
+[28.129757] (-) TimerEvent: {}
+[28.205766] (serial) StdoutLine: {'line': b'[ 71%] Built target gtest\n'}
+[28.229935] (-) TimerEvent: {}
+[28.321246] (serial) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object tests/CMakeFiles/serial-test-timer.dir/unit/unix_timer_tests.cc.o\x1b[0m\n'}
+[28.322037] (serial) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object tests/CMakeFiles/serial-test.dir/unix_serial_tests.cc.o\x1b[0m\n'}
+[28.330115] (-) TimerEvent: {}
+[28.430840] (-) TimerEvent: {}
+[28.531546] (-) TimerEvent: {}
+[28.632211] (-) TimerEvent: {}
+[28.732871] (-) TimerEvent: {}
+[28.833598] (-) TimerEvent: {}
+[28.934308] (-) TimerEvent: {}
+[29.035078] (-) TimerEvent: {}
+[29.135996] (-) TimerEvent: {}
+[29.236927] (-) TimerEvent: {}
+[29.337770] (-) TimerEvent: {}
+[29.438596] (-) TimerEvent: {}
+[29.539341] (-) TimerEvent: {}
+[29.640562] (-) TimerEvent: {}
+[29.741463] (-) TimerEvent: {}
+[29.842418] (-) TimerEvent: {}
+[29.943436] (-) TimerEvent: {}
+[30.044184] (-) TimerEvent: {}
+[30.145068] (-) TimerEvent: {}
+[30.245992] (-) TimerEvent: {}
+[30.346854] (-) TimerEvent: {}
+[30.447903] (-) TimerEvent: {}
+[30.548910] (-) TimerEvent: {}
+[30.650199] (-) TimerEvent: {}
+[30.751122] (-) TimerEvent: {}
+[30.852786] (-) TimerEvent: {}
+[30.953597] (-) TimerEvent: {}
+[31.054874] (-) TimerEvent: {}
+[31.155725] (-) TimerEvent: {}
+[31.257147] (-) TimerEvent: {}
+[31.357998] (-) TimerEvent: {}
+[31.459593] (-) TimerEvent: {}
+[31.560411] (-) TimerEvent: {}
+[31.661232] (-) TimerEvent: {}
+[31.762053] (-) TimerEvent: {}
+[31.862896] (-) TimerEvent: {}
+[31.963636] (-) TimerEvent: {}
+[32.064361] (-) TimerEvent: {}
+[32.165145] (-) TimerEvent: {}
+[32.203919] (serial) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/bind/detail/requires_cxx11.hpp:9\x1b[m\x1b[K,\n'}
+[32.204969] (serial) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/bind/bind.hpp:24\x1b[m\x1b[K,\n'}
+[32.205559] (serial) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/bind.hpp:29\x1b[m\x1b[K,\n'}
+[32.206140] (serial) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/yusen/robot_ws/src/serial/tests/unix_serial_tests.cc:23\x1b[m\x1b[K:\n'}
+[32.206737] (serial) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/bind.hpp:36:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.\x1b[m\x1b[K\xe2\x80\x99\n'}
+[32.207300] (serial) StderrLine: {'line': b'   36 | \x1b[01;36m\x1b[KBOOST_PRAGMA_MESSAGE\x1b[m\x1b[K(\n'}
+[32.207919] (serial) StderrLine: {'line': b'      | \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[32.265357] (-) TimerEvent: {}
+[32.366183] (-) TimerEvent: {}
+[32.466962] (-) TimerEvent: {}
+[32.567693] (-) TimerEvent: {}
+[32.668419] (-) TimerEvent: {}
+[32.769179] (-) TimerEvent: {}
+[32.869962] (-) TimerEvent: {}
+[32.970708] (-) TimerEvent: {}
+[32.995431] (serial) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking CXX executable serial-test-timer\x1b[0m\n'}
+[33.070910] (-) TimerEvent: {}
+[33.172178] (-) TimerEvent: {}
+[33.273040] (-) TimerEvent: {}
+[33.374338] (-) TimerEvent: {}
+[33.475197] (-) TimerEvent: {}
+[33.569197] (serial) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable serial-test\x1b[0m\n'}
+[33.575412] (-) TimerEvent: {}
+[33.602822] (serial) StdoutLine: {'line': b'[100%] Built target serial-test-timer\n'}
+[33.675679] (-) TimerEvent: {}
+[33.776393] (-) TimerEvent: {}
+[33.877164] (-) TimerEvent: {}
+[33.978025] (-) TimerEvent: {}
+[34.079039] (-) TimerEvent: {}
+[34.145591] (serial) StdoutLine: {'line': b'[100%] Built target serial-test\n'}
+[34.179222] (-) TimerEvent: {}
+[34.201715] (serial) CommandEnded: {'returncode': 0}
+[34.203974] (serial) JobProgress: {'identifier': 'serial', 'progress': 'install'}
+[34.204923] (serial) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yusen/robot_ws/build/serial'], 'cwd': '/home/yusen/robot_ws/build/serial', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.109 34398 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/yusen/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/yusen/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/serial', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.109 34398 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/yusen/robot_ws/build/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/yusen/robot_ws/install/serial_motor_demo:/opt/ros/jazzy'}), 'shell': False}
+[34.251424] (serial) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[34.253200] (serial) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[34.254742] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/lib/libserial.a\n'}
+[34.279393] (-) TimerEvent: {}
+[34.304834] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/include/serial/serial.h\n'}
+[34.354097] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/include/serial/v8stdint.h\n'}
+[34.379605] (-) TimerEvent: {}
+[34.403196] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/environment/library_path.sh\n'}
+[34.453360] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/environment/library_path.dsv\n'}
+[34.479806] (-) TimerEvent: {}
+[34.505063] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial\n'}
+[34.555980] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial\n'}
+[34.579981] (-) TimerEvent: {}
+[34.604417] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/environment/ament_prefix_path.sh\n'}
+[34.652861] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/environment/ament_prefix_path.dsv\n'}
+[34.680183] (-) TimerEvent: {}
+[34.702385] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/environment/path.sh\n'}
+[34.759113] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/environment/path.dsv\n'}
+[34.780396] (-) TimerEvent: {}
+[34.812213] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/local_setup.bash\n'}
+[34.861470] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/local_setup.sh\n'}
+[34.880647] (-) TimerEvent: {}
+[34.909767] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/local_setup.zsh\n'}
+[34.958233] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/local_setup.dsv\n'}
+[34.980812] (-) TimerEvent: {}
+[35.008111] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/package.dsv\n'}
+[35.058142] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/ament_index/resource_index/packages/serial\n'}
+[35.080979] (-) TimerEvent: {}
+[35.106763] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[35.155677] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[35.181161] (-) TimerEvent: {}
+[35.204549] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/cmake/serialConfig.cmake\n'}
+[35.252719] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/cmake/serialConfig-version.cmake\n'}
+[35.281373] (-) TimerEvent: {}
+[35.301774] (serial) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/serial/share/serial/package.xml\n'}
+[35.357694] (serial) CommandEnded: {'returncode': 0}
+[35.381767] (-) TimerEvent: {}
+[35.410335] (serial) JobEnded: {'identifier': 'serial', 'rc': 0}
+[35.413911] (diffdrive_arduino) JobStarted: {'identifier': 'diffdrive_arduino'}
+[35.453229] (diffdrive_arduino) JobProgress: {'identifier': 'diffdrive_arduino', 'progress': 'cmake'}
+[35.455561] (diffdrive_arduino) Command: {'cmd': ['/usr/bin/cmake', '/home/yusen/robot_ws/src/diffdrive_arduino', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/yusen/robot_ws/install/diffdrive_arduino'], 'cwd': '/home/yusen/robot_ws/build/diffdrive_arduino', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.109 34398 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yusen/robot_ws/install/serial/lib:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/yusen/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/yusen/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/yusen/robot_ws/install/serial:/home/yusen/robot_ws/install/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/diffdrive_arduino', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.109 34398 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/yusen/robot_ws/build/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/yusen/robot_ws/install/serial:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/yusen/robot_ws/install/serial_motor_demo:/opt/ros/jazzy'}), 'shell': False}
+[35.481990] (-) TimerEvent: {}
+[35.582788] (-) TimerEvent: {}
+[35.683525] (-) TimerEvent: {}
+[35.756185] (diffdrive_arduino) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[35.783684] (-) TimerEvent: {}
+[35.884454] (-) TimerEvent: {}
+[35.985220] (-) TimerEvent: {}
+[36.045804] (diffdrive_arduino) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[36.085420] (-) TimerEvent: {}
+[36.136952] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[36.185666] (-) TimerEvent: {}
+[36.286314] (-) TimerEvent: {}
+[36.386985] (-) TimerEvent: {}
+[36.487663] (-) TimerEvent: {}
+[36.588337] (-) TimerEvent: {}
+[36.632076] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[36.668784] (diffdrive_arduino) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[36.669780] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[36.671438] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[36.688557] (-) TimerEvent: {}
+[36.724145] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[36.788783] (-) TimerEvent: {}
+[36.889548] (-) TimerEvent: {}
+[36.990298] (-) TimerEvent: {}
+[37.091134] (-) TimerEvent: {}
+[37.191879] (-) TimerEvent: {}
+[37.248620] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[37.285252] (diffdrive_arduino) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[37.286372] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[37.288214] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[37.292022] (-) TimerEvent: {}
+[37.318841] (diffdrive_arduino) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[37.392194] (-) TimerEvent: {}
+[37.492808] (-) TimerEvent: {}
+[37.593365] (-) TimerEvent: {}
+[37.693996] (-) TimerEvent: {}
+[37.794644] (-) TimerEvent: {}
+[37.895313] (-) TimerEvent: {}
+[37.996109] (-) TimerEvent: {}
+[38.096962] (-) TimerEvent: {}
+[38.108164] (diffdrive_arduino) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[38.197081] (-) TimerEvent: {}
+[38.297638] (-) TimerEvent: {}
+[38.398298] (-) TimerEvent: {}
+[38.456723] (diffdrive_arduino) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[38.498453] (-) TimerEvent: {}
+[38.599042] (-) TimerEvent: {}
+[38.699610] (-) TimerEvent: {}
+[38.800197] (-) TimerEvent: {}
+[38.816293] (diffdrive_arduino) StdoutLine: {'line': b'-- Found serial: 1.2.1 (/home/yusen/robot_ws/install/serial/share/serial/cmake)\n'}
+[38.900373] (-) TimerEvent: {}
+[39.000986] (-) TimerEvent: {}
+[39.014766] (diffdrive_arduino) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:16 (find_package):\n'}
+[39.015681] (diffdrive_arduino) StderrLine: {'line': b'  By not providing "Findhardware_interface.cmake" in CMAKE_MODULE_PATH this\n'}
+[39.016065] (diffdrive_arduino) StderrLine: {'line': b'  project has asked CMake to find a package configuration file provided by\n'}
+[39.016371] (diffdrive_arduino) StderrLine: {'line': b'  "hardware_interface", but CMake did not find one.\n'}
+[39.016751] (diffdrive_arduino) StderrLine: {'line': b'\n'}
+[39.017053] (diffdrive_arduino) StderrLine: {'line': b'  Could not find a package configuration file provided by\n'}
+[39.017371] (diffdrive_arduino) StderrLine: {'line': b'  "hardware_interface" with any of the following names:\n'}
+[39.017847] (diffdrive_arduino) StderrLine: {'line': b'\n'}
+[39.018179] (diffdrive_arduino) StderrLine: {'line': b'    hardware_interfaceConfig.cmake\n'}
+[39.018528] (diffdrive_arduino) StderrLine: {'line': b'    hardware_interface-config.cmake\n'}
+[39.018952] (diffdrive_arduino) StderrLine: {'line': b'\n'}
+[39.019285] (diffdrive_arduino) StderrLine: {'line': b'  Add the installation prefix of "hardware_interface" to CMAKE_PREFIX_PATH or\n'}
+[39.019759] (diffdrive_arduino) StderrLine: {'line': b'  set "hardware_interface_DIR" to a directory containing one of the above\n'}
+[39.020361] (diffdrive_arduino) StderrLine: {'line': b'  files.  If "hardware_interface" provides a separate development package or\n'}
+[39.021302] (diffdrive_arduino) StderrLine: {'line': b'  SDK, be sure it has been installed.\n'}
+[39.022412] (diffdrive_arduino) StderrLine: {'line': b'\n'}
+[39.023064] (diffdrive_arduino) StderrLine: {'line': b'\x1b[0m\n'}
+[39.023816] (diffdrive_arduino) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[39.035684] (diffdrive_arduino) CommandEnded: {'returncode': 1}
+[39.101449] (-) TimerEvent: {}
+[39.116988] (diffdrive_arduino) JobEnded: {'identifier': 'diffdrive_arduino', 'rc': 1}
+[39.120534] (-) EventReactorShutdown: {}

@@ -1,0 +1,126 @@
+[0.000000] (-) TimerEvent: {}
+[0.000919] (my_package) JobQueued: {'identifier': 'my_package', 'dependencies': OrderedDict()}
+[0.001706] (my_package) JobStarted: {'identifier': 'my_package'}
+[0.054934] (my_package) JobProgress: {'identifier': 'my_package', 'progress': 'cmake'}
+[0.057303] (my_package) Command: {'cmd': ['/usr/bin/cmake', '/home/yusen/robot_ws/src/my_package/src/my_package', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/yusen/robot_ws/install/my_package'], 'cwd': '/home/yusen/robot_ws/build/my_package', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.106 41854 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/my_package', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.106 41854 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099364] (-) TimerEvent: {}
+[0.200334] (-) TimerEvent: {}
+[0.301323] (-) TimerEvent: {}
+[0.402145] (-) TimerEvent: {}
+[0.502939] (-) TimerEvent: {}
+[0.603775] (-) TimerEvent: {}
+[0.704670] (-) TimerEvent: {}
+[0.805547] (-) TimerEvent: {}
+[0.906189] (-) TimerEvent: {}
+[1.007094] (-) TimerEvent: {}
+[1.108123] (-) TimerEvent: {}
+[1.209145] (-) TimerEvent: {}
+[1.310054] (-) TimerEvent: {}
+[1.410991] (-) TimerEvent: {}
+[1.415645] (my_package) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[1.511192] (-) TimerEvent: {}
+[1.611959] (-) TimerEvent: {}
+[1.713041] (-) TimerEvent: {}
+[1.814056] (-) TimerEvent: {}
+[1.914966] (-) TimerEvent: {}
+[2.015990] (-) TimerEvent: {}
+[2.116981] (-) TimerEvent: {}
+[2.217913] (-) TimerEvent: {}
+[2.284285] (my_package) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[2.318106] (-) TimerEvent: {}
+[2.404236] (my_package) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.418304] (-) TimerEvent: {}
+[2.519019] (-) TimerEvent: {}
+[2.619856] (-) TimerEvent: {}
+[2.720575] (-) TimerEvent: {}
+[2.821260] (-) TimerEvent: {}
+[2.922024] (-) TimerEvent: {}
+[2.983020] (my_package) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.017358] (my_package) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.019573] (my_package) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.022231] (my_package) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.022779] (-) TimerEvent: {}
+[3.077328] (my_package) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.122995] (-) TimerEvent: {}
+[3.223689] (-) TimerEvent: {}
+[3.324501] (-) TimerEvent: {}
+[3.425147] (-) TimerEvent: {}
+[3.525834] (-) TimerEvent: {}
+[3.587133] (my_package) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.623100] (my_package) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.624125] (my_package) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.625925] (my_package) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.626409] (-) TimerEvent: {}
+[3.662614] (my_package) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[3.726639] (-) TimerEvent: {}
+[3.827327] (-) TimerEvent: {}
+[3.927918] (-) TimerEvent: {}
+[4.028488] (-) TimerEvent: {}
+[4.129055] (-) TimerEvent: {}
+[4.229687] (-) TimerEvent: {}
+[4.330214] (-) TimerEvent: {}
+[4.408820] (my_package) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[4.430553] (-) TimerEvent: {}
+[4.531281] (-) TimerEvent: {}
+[4.631844] (-) TimerEvent: {}
+[4.732497] (-) TimerEvent: {}
+[4.765568] (my_package) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[4.832580] (-) TimerEvent: {}
+[4.933178] (-) TimerEvent: {}
+[5.033904] (-) TimerEvent: {}
+[5.134568] (-) TimerEvent: {}
+[5.146768] (my_package) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[5.234734] (-) TimerEvent: {}
+[5.335311] (-) TimerEvent: {}
+[5.435985] (-) TimerEvent: {}
+[5.536678] (-) TimerEvent: {}
+[5.637238] (-) TimerEvent: {}
+[5.737885] (-) TimerEvent: {}
+[5.747585] (my_package) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[5.748155] (my_package) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[5.751541] (my_package) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.754996] (my_package) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[5.762342] (my_package) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.774747] (my_package) StdoutLine: {'line': b'-- Configuring done (5.4s)\n'}
+[5.796193] (my_package) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[5.803508] (my_package) StdoutLine: {'line': b'-- Build files have been written to: /home/yusen/robot_ws/build/my_package\n'}
+[5.821357] (my_package) CommandEnded: {'returncode': 0}
+[5.822866] (my_package) JobProgress: {'identifier': 'my_package', 'progress': 'build'}
+[5.824730] (my_package) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yusen/robot_ws/build/my_package', '--', '-j4', '-l4'], 'cwd': '/home/yusen/robot_ws/build/my_package', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.106 41854 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/my_package', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.106 41854 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[5.838058] (-) TimerEvent: {}
+[5.938796] (-) TimerEvent: {}
+[6.027915] (my_package) CommandEnded: {'returncode': 0}
+[6.029801] (my_package) JobProgress: {'identifier': 'my_package', 'progress': 'install'}
+[6.038992] (-) TimerEvent: {}
+[6.077636] (my_package) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yusen/robot_ws/build/my_package'], 'cwd': '/home/yusen/robot_ws/build/my_package', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yusen', 'SSH_CLIENT': '192.168.1.106 41854 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yusen', 'OLDPWD': '/home/yusen/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yusen', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/yusen/robot_ws/build/my_package', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.106 41854 192.168.1.60 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[6.118169] (my_package) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.119858] (my_package) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[6.122194] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/launch/listener.launch.py\n'}
+[6.139168] (-) TimerEvent: {}
+[6.167650] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/launch/talker.launch.py\n'}
+[6.214206] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/ament_index/resource_index/package_run_dependencies/my_package\n'}
+[6.239347] (-) TimerEvent: {}
+[6.261790] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/ament_index/resource_index/parent_prefix_path/my_package\n'}
+[6.308247] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/environment/ament_prefix_path.sh\n'}
+[6.339559] (-) TimerEvent: {}
+[6.355441] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/environment/ament_prefix_path.dsv\n'}
+[6.402411] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/environment/path.sh\n'}
+[6.439729] (-) TimerEvent: {}
+[6.449117] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/environment/path.dsv\n'}
+[6.495052] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.bash\n'}
+[6.539904] (-) TimerEvent: {}
+[6.541139] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.sh\n'}
+[6.587218] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.zsh\n'}
+[6.633205] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.dsv\n'}
+[6.640065] (-) TimerEvent: {}
+[6.680818] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/package.dsv\n'}
+[6.727542] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/ament_index/resource_index/packages/my_package\n'}
+[6.740258] (-) TimerEvent: {}
+[6.774635] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/cmake/my_packageConfig.cmake\n'}
+[6.821029] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/cmake/my_packageConfig-version.cmake\n'}
+[6.840460] (-) TimerEvent: {}
+[6.867821] (my_package) StdoutLine: {'line': b'-- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/package.xml\n'}
+[6.919483] (my_package) CommandEnded: {'returncode': 0}
+[6.940571] (-) TimerEvent: {}
+[7.012766] (my_package) JobEnded: {'identifier': 'my_package', 'rc': 0}
+[7.015110] (-) EventReactorShutdown: {}

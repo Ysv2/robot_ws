@@ -1,0 +1,23 @@
+[0.075s] Invoking command in '/home/yusen/robot_ws/build/my_package': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/yusen/robot_ws/build/my_package -- -j4 -l4
+[0.371s] Invoked command in '/home/yusen/robot_ws/build/my_package' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/yusen/robot_ws/build/my_package -- -j4 -l4
+[0.448s] Invoking command in '/home/yusen/robot_ws/build/my_package': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/yusen/robot_ws/build/my_package
+[0.536s] -- Install configuration: ""
+[0.537s] -- Execute custom install script
+[0.552s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/launch/listener.launch.py
+[0.564s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/launch/talker.launch.py
+[0.572s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/ament_index/resource_index/package_run_dependencies/my_package
+[0.578s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/ament_index/resource_index/parent_prefix_path/my_package
+[0.583s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/environment/ament_prefix_path.sh
+[0.583s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/environment/ament_prefix_path.dsv
+[0.589s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/environment/path.sh
+[0.592s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/environment/path.dsv
+[0.598s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.bash
+[0.602s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.sh
+[0.608s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.zsh
+[0.611s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/local_setup.dsv
+[0.617s] -- Symlinking: /home/yusen/robot_ws/install/my_package/share/my_package/package.dsv
+[0.688s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/ament_index/resource_index/packages/my_package
+[0.693s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/cmake/my_packageConfig.cmake
+[0.693s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/cmake/my_packageConfig-version.cmake
+[0.704s] -- Up-to-date symlink: /home/yusen/robot_ws/install/my_package/share/my_package/package.xml
+[0.723s] Invoked command in '/home/yusen/robot_ws/build/my_package' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/yusen/robot_ws/build/my_package

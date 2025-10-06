@@ -1,0 +1,40 @@
+[4.350s] Invoking command in '/home/yusen/robot_ws/build/serial_motor_demo': AMENT_PREFIX_PATH=/home/yusen/robot_ws/install/serial_motor_demo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yusen/robot_ws/install/serial_motor_demo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/yusen/robot_ws/build/serial_motor_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yusen/robot_ws/build/serial_motor_demo/build --no-deps symlink_data
+[4.891s] /usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+[4.891s] !!
+[4.892s] 
+[4.892s]         ********************************************************************************
+[4.892s]         Usage of dash-separated 'script-dir' will not be supported in future
+[4.893s]         versions. Please use the underscore name 'script_dir' instead.
+[4.893s] 
+[4.893s]         This deprecation is overdue, please update your project and remove deprecated
+[4.894s]         calls to avoid build errors in the future.
+[4.894s] 
+[4.894s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[4.895s]         ********************************************************************************
+[4.895s] 
+[4.895s] !!
+[4.896s]   opt = self.warn_dash_deprecation(opt, section)
+[5.781s] running develop
+[6.721s] running egg_info
+[6.722s] creating serial_motor_demo.egg-info
+[6.802s] writing serial_motor_demo.egg-info/PKG-INFO
+[6.803s] writing dependency_links to serial_motor_demo.egg-info/dependency_links.txt
+[6.804s] writing entry points to serial_motor_demo.egg-info/entry_points.txt
+[6.804s] writing requirements to serial_motor_demo.egg-info/requires.txt
+[6.805s] writing top-level names to serial_motor_demo.egg-info/top_level.txt
+[6.805s] writing manifest file 'serial_motor_demo.egg-info/SOURCES.txt'
+[6.977s] reading manifest file 'serial_motor_demo.egg-info/SOURCES.txt'
+[6.979s] writing manifest file 'serial_motor_demo.egg-info/SOURCES.txt'
+[7.066s] running build_ext
+[7.067s] Creating /home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages/serial-motor-demo.egg-link (link to .)
+[7.069s] Installing driver script to /home/yusen/robot_ws/install/serial_motor_demo/lib/serial_motor_demo
+[7.070s] Installing gui script to /home/yusen/robot_ws/install/serial_motor_demo/lib/serial_motor_demo
+[7.071s] 
+[7.071s] Installed /home/yusen/robot_ws/build/serial_motor_demo
+[7.072s] running symlink_data
+[7.073s] creating /home/yusen/robot_ws/install/serial_motor_demo/share/ament_index
+[7.073s] creating /home/yusen/robot_ws/install/serial_motor_demo/share/ament_index/resource_index
+[7.074s] creating /home/yusen/robot_ws/install/serial_motor_demo/share/ament_index/resource_index/packages
+[7.074s] symbolically linking /home/yusen/robot_ws/build/serial_motor_demo/resource/serial_motor_demo -> /home/yusen/robot_ws/install/serial_motor_demo/share/ament_index/resource_index/packages
+[7.075s] symbolically linking /home/yusen/robot_ws/build/serial_motor_demo/package.xml -> /home/yusen/robot_ws/install/serial_motor_demo/share/serial_motor_demo
+[7.233s] Invoked command in '/home/yusen/robot_ws/build/serial_motor_demo' returned '0': AMENT_PREFIX_PATH=/home/yusen/robot_ws/install/serial_motor_demo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yusen/robot_ws/install/serial_motor_demo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/yusen/robot_ws/build/serial_motor_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yusen/robot_ws/build/serial_motor_demo/build --no-deps symlink_data

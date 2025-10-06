@@ -1,0 +1,53 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/diffdrive_arduino.dir/hardware/diffbot_system.cpp.o[0m
+[01m[K/home/yusen/robot_ws/src/diffdrive_arduino/hardware/diffbot_system.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn diffdrive_arduino::DiffDriveArduinoHardware::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’:
+[01m[K/home/yusen/robot_ws/src/diffdrive_arduino/hardware/diffbot_system.cpp:32:49:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvirtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn hardware_interface::HardwareComponentInterface::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’ is deprecated: Use on_init(const HardwareComponentInterfaceParams & params) instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   32 |     [01;35m[Khardware_interface::SystemInterface::on_init(info)[m[K !=
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/system_interface.hpp:18[m[K,
+                 from [01m[K/home/yusen/robot_ws/src/diffdrive_arduino/hardware/include/diffdrive_arduino/diffbot_system.hpp:24[m[K,
+                 from [01m[K/home/yusen/robot_ws/src/diffdrive_arduino/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/hardware_component_interface.hpp:209:26:[m[K [01;36m[Knote: [m[Kdeclared here
+  209 |   virtual CallbackReturn [01;36m[Kon_init[m[K(const HardwareInfo & hardware_info)
+      |                          [01;36m[K^~~~~~~[m[K
+[100%] [32m[1mLinking CXX shared library libdiffdrive_arduino.so[0m
+[100%] Built target diffdrive_arduino
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino//diffdrive_arduino.xml
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/arduino_comms.hpp
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/diffbot_system.hpp
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/visibility_control.h
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/wheel.hpp
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/launch/view_robot.launch.py
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/ros2_control/diffbot.ros2_control.xacro
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot.materials.xacro
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot.urdf.xacro
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot_description.urdf.xacro
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/rviz/diffbot.rviz
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/rviz/diffbot_view.rviz
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/launch/diffbot.launch.py
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/config/diffbot_controllers.yaml
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/library_path.sh
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/library_path.dsv
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/package_run_dependencies/diffdrive_arduino
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/parent_prefix_path/diffdrive_arduino
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/ament_prefix_path.sh
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/ament_prefix_path.dsv
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/path.sh
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/path.dsv
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.bash
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.sh
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.zsh
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.dsv
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.dsv
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/packages/diffdrive_arduino
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/diffdrive_arduino
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/diffdrive_arduinoConfig.cmake
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/diffdrive_arduinoConfig-version.cmake
+-- Symlinking: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.xml
+-- Installing: /home/yusen/robot_ws/install/diffdrive_arduino/lib/libdiffdrive_arduino.so
+-- Set non-toolchain portion of runtime path of "/home/yusen/robot_ws/install/diffdrive_arduino/lib/libdiffdrive_arduino.so" to ""
+-- Installing: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/export_diffdrive_arduinoExport.cmake
+-- Installing: /home/yusen/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/export_diffdrive_arduinoExport-noconfig.cmake

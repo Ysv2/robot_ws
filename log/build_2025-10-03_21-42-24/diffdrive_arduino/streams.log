@@ -1,0 +1,31 @@
+[0.097s] Invoking command in '/home/yusen/robot_ws/build/diffdrive_arduino': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/yusen/robot_ws/build/diffdrive_arduino -- -j4 -l4
+[0.296s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.589s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.745s] -- Found hardware_interface: 4.37.0 (/opt/ros/jazzy/share/hardware_interface/cmake)
+[3.024s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.125s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.210s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.296s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.485s] -- Found TinyXML2 via Config file: /usr/lib/aarch64-linux-gnu/cmake/tinyxml2
+[4.697s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[4.713s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[4.844s] -- Found TinyXML2 via Config file: /usr/lib/aarch64-linux-gnu/cmake/tinyxml2
+[4.900s] -- Found TinyXML2 via Config file: /usr/lib/aarch64-linux-gnu/cmake/tinyxml2
+[4.997s] -- Found TinyXML2 via Config file: /usr/lib/aarch64-linux-gnu/cmake/tinyxml2
+[5.037s] -- Found TinyXML2 via Config file: /usr/lib/aarch64-linux-gnu/cmake/tinyxml2
+[5.080s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.846s] -- Found ament_cmake_gtest: 2.5.4 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[6.385s] -- Configuring done (6.1s)
+[6.663s] -- Generating done (0.2s)
+[6.705s] -- Build files have been written to: /home/yusen/robot_ws/build/diffdrive_arduino
+[6.958s] [ 50%] [32mBuilding CXX object CMakeFiles/diffdrive_arduino.dir/hardware/diffbot_system.cpp.o[0m
+[9.399s] In file included from [01m[K/home/yusen/robot_ws/src/diffdrive_arduino/hardware/include/diffdrive_arduino/diffbot_system.hpp:34[m[K,
+[9.400s]                  from [01m[K/home/yusen/robot_ws/src/diffdrive_arduino/hardware/diffbot_system.cpp:15[m[K:
+[9.406s] [01m[K/home/yusen/robot_ws/src/diffdrive_arduino/hardware/include/diffdrive_arduino/arduino_comms.hpp:7:10:[m[K [01;31m[Kfatal error: [m[Klibserial/SerialPort.h: No such file or directory
+[9.408s]     7 | #include [01;31m[K<libserial/SerialPort.h>[m[K
+[9.411s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[9.412s] compilation terminated.
+[9.414s] gmake[2]: *** [CMakeFiles/diffdrive_arduino.dir/build.make:76: CMakeFiles/diffdrive_arduino.dir/hardware/diffbot_system.cpp.o] Error 1
+[9.415s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/diffdrive_arduino.dir/all] Error 2
+[9.417s] gmake: *** [Makefile:146: all] Error 2
+[9.424s] Invoked command in '/home/yusen/robot_ws/build/diffdrive_arduino' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/yusen/robot_ws/build/diffdrive_arduino -- -j4 -l4

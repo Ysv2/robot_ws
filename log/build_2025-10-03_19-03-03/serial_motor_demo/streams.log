@@ -1,0 +1,33 @@
+[7.589s] Invoking command in '/home/yusen/robot_ws/build/serial_motor_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/yusen/robot_ws/build/serial_motor_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:/home/yusen/robot_ws/build/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yusen/robot_ws/build/serial_motor_demo/build --no-deps symlink_data
+[8.772s] /usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+[8.773s] !!
+[8.776s] 
+[8.777s]         ********************************************************************************
+[8.778s]         Usage of dash-separated 'script-dir' will not be supported in future
+[8.782s]         versions. Please use the underscore name 'script_dir' instead.
+[8.783s] 
+[8.784s]         This deprecation is overdue, please update your project and remove deprecated
+[8.787s]         calls to avoid build errors in the future.
+[8.788s] 
+[8.789s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[8.790s]         ********************************************************************************
+[8.790s] 
+[8.794s] !!
+[8.795s]   opt = self.warn_dash_deprecation(opt, section)
+[11.218s] running develop
+[13.243s] running egg_info
+[13.425s] writing serial_motor_demo.egg-info/PKG-INFO
+[13.427s] writing dependency_links to serial_motor_demo.egg-info/dependency_links.txt
+[13.429s] writing entry points to serial_motor_demo.egg-info/entry_points.txt
+[13.431s] writing requirements to serial_motor_demo.egg-info/requires.txt
+[13.433s] writing top-level names to serial_motor_demo.egg-info/top_level.txt
+[13.779s] reading manifest file 'serial_motor_demo.egg-info/SOURCES.txt'
+[13.784s] writing manifest file 'serial_motor_demo.egg-info/SOURCES.txt'
+[14.000s] running build_ext
+[14.001s] Creating /home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages/serial-motor-demo.egg-link (link to .)
+[14.006s] Installing driver script to /home/yusen/robot_ws/install/serial_motor_demo/lib/serial_motor_demo
+[14.008s] Installing gui script to /home/yusen/robot_ws/install/serial_motor_demo/lib/serial_motor_demo
+[14.010s] 
+[14.011s] Installed /home/yusen/robot_ws/build/serial_motor_demo
+[14.012s] running symlink_data
+[14.212s] Invoked command in '/home/yusen/robot_ws/build/serial_motor_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/yusen/robot_ws/build/serial_motor_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/home/yusen/robot_ws/install/serial_motor_demo_msgs/lib/python3.12/site-packages:/home/yusen/robot_ws/build/serial_motor_demo:/home/yusen/robot_ws/install/serial_motor_demo/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yusen/robot_ws/build/serial_motor_demo/build --no-deps symlink_data

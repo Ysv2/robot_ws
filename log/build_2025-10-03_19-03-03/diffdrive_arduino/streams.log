@@ -1,0 +1,36 @@
+[0.047s] Invoking command in '/home/yusen/robot_ws/build/diffdrive_arduino': AMENT_PREFIX_PATH=/home/yusen/robot_ws/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yusen/robot_ws/install/serial:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/yusen/robot_ws/install/serial_motor_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/yusen/robot_ws/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/yusen/robot_ws/src/diffdrive_arduino -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yusen/robot_ws/install/diffdrive_arduino
+[0.343s] -- The C compiler identification is GNU 13.3.0
+[0.632s] -- The CXX compiler identification is GNU 13.3.0
+[0.723s] -- Detecting C compiler ABI info
+[1.219s] -- Detecting C compiler ABI info - done
+[1.255s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.256s] -- Detecting C compile features
+[1.258s] -- Detecting C compile features - done
+[1.311s] -- Detecting CXX compiler ABI info
+[1.835s] -- Detecting CXX compiler ABI info - done
+[1.872s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.873s] -- Detecting CXX compile features
+[1.875s] -- Detecting CXX compile features - done
+[1.905s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.695s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.043s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.403s] -- Found serial: 1.2.1 (/home/yusen/robot_ws/install/serial/share/serial/cmake)
+[3.601s] [31mCMake Error at CMakeLists.txt:16 (find_package):
+[3.602s]   By not providing "Findhardware_interface.cmake" in CMAKE_MODULE_PATH this
+[3.602s]   project has asked CMake to find a package configuration file provided by
+[3.603s]   "hardware_interface", but CMake did not find one.
+[3.603s] 
+[3.603s]   Could not find a package configuration file provided by
+[3.604s]   "hardware_interface" with any of the following names:
+[3.604s] 
+[3.604s]     hardware_interfaceConfig.cmake
+[3.605s]     hardware_interface-config.cmake
+[3.605s] 
+[3.606s]   Add the installation prefix of "hardware_interface" to CMAKE_PREFIX_PATH or
+[3.606s]   set "hardware_interface_DIR" to a directory containing one of the above
+[3.607s]   files.  If "hardware_interface" provides a separate development package or
+[3.608s]   SDK, be sure it has been installed.
+[3.609s] 
+[3.610s] [0m
+[3.610s] -- Configuring incomplete, errors occurred!
+[3.622s] Invoked command in '/home/yusen/robot_ws/build/diffdrive_arduino' returned '1': AMENT_PREFIX_PATH=/home/yusen/robot_ws/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/yusen/robot_ws/install/serial:/home/yusen/robot_ws/install/serial_motor_demo_msgs:/home/yusen/robot_ws/install/my_package:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/yusen/robot_ws/install/serial_motor_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/yusen/robot_ws/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/yusen/robot_ws/src/diffdrive_arduino -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yusen/robot_ws/install/diffdrive_arduino

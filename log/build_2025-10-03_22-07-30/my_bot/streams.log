@@ -1,0 +1,59 @@
+[0.091s] Invoking command in '/home/yusen/robot_ws/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/yusen/robot_ws/src/my_bot -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yusen/robot_ws/install/my_bot
+[1.124s] -- The C compiler identification is GNU 13.3.0
+[1.577s] -- The CXX compiler identification is GNU 13.3.0
+[1.777s] -- Detecting C compiler ABI info
+[2.650s] -- Detecting C compiler ABI info - done
+[2.695s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.697s] -- Detecting C compile features
+[2.701s] -- Detecting C compile features - done
+[2.756s] -- Detecting CXX compiler ABI info
+[3.344s] -- Detecting CXX compiler ABI info - done
+[3.384s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.386s] -- Detecting CXX compile features
+[3.387s] -- Detecting CXX compile features - done
+[3.420s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.264s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[4.642s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[5.047s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[5.834s] -- Added test 'copyright' to check source files copyright and LICENSE
+[5.860s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.862s] -- Configured 'flake8' exclude dirs and/or files: 
+[5.866s] -- Added test 'lint_cmake' to check CMake code style
+[5.872s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.886s] -- Added test 'xmllint' to check XML markup files
+[5.898s] -- Configuring done (5.8s)
+[5.923s] -- Generating done (0.0s)
+[5.933s] -- Build files have been written to: /home/yusen/robot_ws/build/my_bot
+[5.952s] Invoked command in '/home/yusen/robot_ws/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/yusen/robot_ws/src/my_bot -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yusen/robot_ws/install/my_bot
+[5.958s] Invoking command in '/home/yusen/robot_ws/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/yusen/robot_ws/build/my_bot -- -j4 -l4
+[6.185s] Invoked command in '/home/yusen/robot_ws/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/yusen/robot_ws/build/my_bot -- -j4 -l4
+[6.191s] Invoking command in '/home/yusen/robot_ws/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/yusen/robot_ws/build/my_bot
+[6.232s] -- Install configuration: ""
+[6.234s] -- Execute custom install script
+[6.237s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/config/diff_controller.yaml
+[6.287s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/config/empty.yaml
+[6.337s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/config/gz_bridge.yaml
+[6.387s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/description/inertial_macros.xacro
+[6.437s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/description/robot.urdf.xacro
+[6.486s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/description/robot_core.xacro
+[6.536s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/description/ros2_control.xacro
+[6.585s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/launch/launch_robot.launch.py
+[6.634s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/launch/launch_sim.launch.py
+[6.685s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/launch/rsp.launch.py
+[6.738s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/worlds/empty.world
+[6.787s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/ament_index/resource_index/package_run_dependencies/my_bot
+[6.837s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/ament_index/resource_index/parent_prefix_path/my_bot
+[6.887s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/environment/ament_prefix_path.sh
+[6.937s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/environment/ament_prefix_path.dsv
+[6.984s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/environment/path.sh
+[7.034s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/environment/path.dsv
+[7.082s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/local_setup.bash
+[7.131s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/local_setup.sh
+[7.181s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/local_setup.zsh
+[7.232s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/local_setup.dsv
+[7.286s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/package.dsv
+[7.338s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/ament_index/resource_index/packages/my_bot
+[7.390s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/cmake/my_botConfig.cmake
+[7.440s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/cmake/my_botConfig-version.cmake
+[7.490s] -- Symlinking: /home/yusen/robot_ws/install/my_bot/share/my_bot/package.xml
+[7.547s] Invoked command in '/home/yusen/robot_ws/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/yusen/robot_ws/build/my_bot
