@@ -37,57 +37,20 @@ def generate_launch_description():
                 )]), launch_arguments={'use_sim_time': 'false', 'use_ros2_control': 'true'}.items()
     )
 
-    # joystick = IncludeLaunchDescription(
-    #             PythonLaunchDescriptionSource([os.path.join(
-    #                 get_package_share_directory(package_name),'launch','joystick.launch.py'
-    #             )]), launch_arguments={'use_sim_time': 'true'}.items()
-    # )
+    joystick = IncludeLaunchDescription(
+                PythonLaunchDescriptionSource([os.path.join(
+                    get_package_share_directory(package_name),'launch','joystick.launch.py'
+                )]), launch_arguments={'use_sim_time': 'true'}.items()
+    )
 
-    # twist_mux_params = os.path.join(get_package_share_directory(package_name),'config','twist_mux.yaml')
-    # twist_mux = Node(
-    #         package="twist_mux",
-    #         executable="twist_mux",
-    #         parameters=[twist_mux_params, {'use_sim_time': True}],
-    #         remappings=[('/cmd_vel_out','/diff_drive_controller/cmd_vel_unstamped')]
-    #     )
+    twist_mux_params = os.path.join(get_package_share_directory(package_name),'config','twist_mux.yaml')
+    twist_mux = Node(
+            package="twist_mux",
+            executable="twist_mux",
+            parameters=[twist_mux_params, {'use_sim_time': True}],
+            remappings=[('/cmd_vel_out','/cmd_vel')]
+        )
 
-
-    # default_world = os.path.join(
-    #     get_package_share_directory(package_name),
-    #     'worlds',
-    #     'empty.world'
-    #     )    
-    
-    # world = LaunchConfiguration('world')
-
-    # world_arg = DeclareLaunchArgument(
-    #     'world',
-    #     default_value=default_world,
-    #     description='World to load'
-    #     )
-
-    # # Include the Gazebo launch file, provided by the ros_gz_sim package
-    # gazebo = IncludeLaunchDescription(
-    #             PythonLaunchDescriptionSource([os.path.join(
-    #                 get_package_share_directory('ros_gz_sim'), 'launch', 'gz_sim.launch.py')]),
-    #                 launch_arguments={'gz_args': ['-r -v4 ', world], 'on_exit_shutdown': 'true'}.items()
-    #          )
-
-    # # Run the spawner node from the ros_gz_sim package. The entity name doesn't really matter if you only have a single robot.
-    # spawn_entity = Node(package='ros_gz_sim', executable='create',
-    #                     arguments=['-topic', 'robot_description',
-    #                                '-name', 'my_bot',
-    #                                '-z', '0.1'],
-    #                     output='screen')
-
-
-    # diff_drive_spawner = Node(
-    #     package="controller_manager",
-    #     executable="spawner",
-    #     arguments=["diff_drive_controller",
-    #               '--param-file',
-    #                robot_controllers, ],
-    # )
 
     robot_description = Command(['ros2 param get --hide-type /robot_state_publisher robot_description'])
 
@@ -147,23 +110,6 @@ def generate_launch_description():
     # )
 
 
-    # bridge_params = os.path.join(get_package_share_directory(package_name),'config','gz_bridge.yaml')
-    # ros_gz_bridge = Node(
-    #     package="ros_gz_bridge",
-    #     executable="parameter_bridge",
-    #     arguments=[
-    #         '--ros-args',
-    #         '-p',
-    #         f'config_file:={bridge_params}',
-    #     ]
-    # )
-
-    # ros_gz_image_bridge = Node(
-    #     package="ros_gz_image",
-    #     executable="image_bridge",
-    #     arguments=["/camera/image_raw"]
-    # )
-
 
 
     # Code for delaying a node (I haven't tested how effective it is)
@@ -189,14 +135,8 @@ def generate_launch_description():
         rsp,
         # joystick,
         # twist_mux,
-        # world_arg,
-        # gazebo,
-        # spawn_entity,
-        # diff_drive_spawner,
-        # joint_broad_spawner,
-        # ros_gz_bridge,
         delayed_controller_manager,
         delayed_diff_drive_spawner,
         delayed_joint_broad_spawner
-        # ros_gz_image_bridge
+
     ])

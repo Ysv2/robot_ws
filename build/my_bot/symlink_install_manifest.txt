@@ -1,6 +1,7 @@
 /home/yusen/robot_ws/install/my_bot/share/my_bot/config/diff_controller.yaml
 /home/yusen/robot_ws/install/my_bot/share/my_bot/config/empty.yaml
 /home/yusen/robot_ws/install/my_bot/share/my_bot/config/gz_bridge.yaml
+/home/yusen/robot_ws/install/my_bot/share/my_bot/config/twist_mux.yaml
 /home/yusen/robot_ws/install/my_bot/share/my_bot/description/inertial_macros.xacro
 /home/yusen/robot_ws/install/my_bot/share/my_bot/description/robot.urdf.xacro
 /home/yusen/robot_ws/install/my_bot/share/my_bot/description/robot_core.xacro
