@@ -313,6 +313,9 @@ message(STATUS "Execute custom install script")
 # install(DIRECTORY "config" "description" "launch" "worlds" "DESTINATION" "share/my_bot")
 ament_cmake_symlink_install_directory("/home/yusen/robot_ws/src/my_bot" DIRECTORY "config" "description" "launch" "worlds" "DESTINATION" "share/my_bot")
 
+# install(PROGRAMS "scripts/odom_motion.py" "DESTINATION" "lib/my_bot")
+ament_cmake_symlink_install_programs("/home/yusen/robot_ws/src/my_bot" PROGRAMS "scripts/odom_motion.py" "DESTINATION" "lib/my_bot")
+
 # install(FILES "/home/yusen/robot_ws/build/my_bot/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/my_bot" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 ament_cmake_symlink_install_files("/home/yusen/robot_ws/src/my_bot" FILES "/home/yusen/robot_ws/build/my_bot/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/my_bot" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 

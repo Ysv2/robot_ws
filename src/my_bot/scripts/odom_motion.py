@@ -178,7 +178,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument(
         '--odom-topic',
-        default='/odom',
+        default='diff_drive_controller/odom',
         help='Odometry topic.',
     )
     parser.add_argument(
@@ -202,7 +202,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         '--angle-tolerance-deg',
         type=positive_float,
-        default=2.0,
+        default=0.5,
         help='Stop when angle error is within this many degrees.',
     )
     parser.add_argument(
