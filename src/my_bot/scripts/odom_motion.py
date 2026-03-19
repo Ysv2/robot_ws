@@ -6,7 +6,7 @@ import sys
 from typing import Optional
 
 import rclpy
-from geometry_msgs.msg import Twist
+from geometry_msgs.msg import TwistStamped
 from nav_msgs.msg import Odometry
 from rclpy.node import Node
 
@@ -31,7 +31,7 @@ class OdomMotionCommander(Node):
         self.start_yaw: Optional[float] = None
         self.goal_reached = False
 
-        self.publisher = self.create_publisher(Twist, args.cmd_topic, 10)
+        self.publisher = self.create_publisher(TwistStamped, args.cmd_topic, 10)
         self.subscription = self.create_subscription(
             Odometry,
             args.odom_topic,
@@ -61,7 +61,18 @@ class OdomMotionCommander(Node):
             self.get_logger().info('Captured starting pose from odometry')
 
     def publish_stop(self) -> None:
-        self.publisher.publish(Twist())
+        self.publisher.publish(self.build_twist_msg())
+
+    def build_twist_msg(
+        self,
+        linear_x: float = 0.0,
+        angular_z: float = 0.0,
+    ) -> TwistStamped:
+        msg = TwistStamped()
+        msg.header.stamp = self.get_clock().now().to_msg()
+        msg.twist.linear.x = linear_x
+        msg.twist.angular.z = angular_z
+        return msg
 
     def finish(self, reason: str) -> None:
         if self.goal_reached:
@@ -103,8 +114,6 @@ class OdomMotionCommander(Node):
         if self.current_odom is None or self.start_x is None:
             return
 
-        twist = Twist()
-
         if self.args.distance is not None:
             progress = self.distance_progress()
             remaining = self.args.distance - progress
@@ -116,8 +125,11 @@ class OdomMotionCommander(Node):
                 )
                 return
 
-            twist.linear.x = math.copysign(self.args.linear_speed, remaining)
-            self.publisher.publish(twist)
+            self.publisher.publish(
+                self.build_twist_msg(
+                    linear_x=math.copysign(self.args.linear_speed, remaining)
+                )
+            )
             return
 
         progress = self.angle_progress()
@@ -126,12 +138,15 @@ class OdomMotionCommander(Node):
         if abs(remaining) <= self.args.angle_tolerance_rad:
             self.finish(
                 f'Angle goal reached. Target: {math.degrees(self.args.angle_rad):.2f} deg, '
-                f'progress: {math.degrees(progress):.2f} deg'
-            )
+                    f'progress: {math.degrees(progress):.2f} deg'
+                )
             return
 
-        twist.angular.z = math.copysign(self.args.angular_speed, remaining)
-        self.publisher.publish(twist)
+        self.publisher.publish(
+            self.build_twist_msg(
+                angular_z=math.copysign(self.args.angular_speed, remaining)
+            )
+        )
 
 
 def positive_float(value: str) -> float:
@@ -158,7 +173,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument(
         '--cmd-topic',
-        default='/diff_drive_controller/cmd_vel_unstamped',
+        default='/diff_drive_controller/cmd_vel',
         help='Velocity command topic.',
     )
     parser.add_argument(
